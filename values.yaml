@@ -9,7 +9,7 @@ replicaCount: 1
 image:
   repository: s4lm4n95/example-api
   # This sets the pull policy for images.
-  pullPolicy: always
+  pullPolicy: Always
   # Overrides the image tag whose default is the chart appVersion.
   tag: "latest"
 
